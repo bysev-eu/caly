@@ -1,0 +1,6 @@
+# suppress known accepted findings with optional expiration
+ignore:
+  - rule_id: "HTTP-006"
+    target: "https://example.com"
+    reason: "Permissions-Policy scheduled for later"
+    expires: "2027-06-01"

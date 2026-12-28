@@ -1,0 +1,32 @@
+# target allowlist (exact domain, *.domain wildcard, or local path prefix)
+scope:
+  allowed_domains:
+    - "example.com"
+    - "*.example.com"
+  allowed_paths:
+    - "./"
+
+# execution settings
+settings:
+  timeout: 12
+  concurrency: 6
+  max_per_host: 2
+  profile: "full"
+  expand_subdomains: false
+  split_reports: false
+  strict_http_tls: false
+  fail_on: ""
+
+# targets to audit in one run
+targets:
+  - "https://example.com"
+  - "./"
+
+# reports auto-saved into report/<target>,<timestamp>/
+reports:
+  out_dir: "report"
+  formats:
+    - "json"
+    - "html"
+    - "pdf"
+    - "sarif"

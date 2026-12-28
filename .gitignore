@@ -1,0 +1,8 @@
+/caly
+/caly.exe
+report/
+report.old/
+.idea/
+*.out
+/audit.yaml
+*.zip
